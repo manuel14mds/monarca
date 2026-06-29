@@ -1,0 +1,58 @@
+[
+  {
+    "file": "hero.jpg",
+    "description": "yellow and white trophy",
+    "author": "Giorgio Trovato",
+    "authorUrl": "https://unsplash.com/@giorgiotrovato",
+    "photoUrl": "https://unsplash.com/photos/yellow-and-white-trophy-_XTY6lD8jgM"
+  },
+  {
+    "file": "copas-trofeos.jpg",
+    "description": "a silver trophy sitting on top of a table",
+    "author": "Michael Fousert",
+    "authorUrl": "https://unsplash.com/@michaelfousert",
+    "photoUrl": "https://unsplash.com/photos/a-silver-trophy-sitting-on-top-of-a-table-w8snfgbEmRY"
+  },
+  {
+    "file": "plaquetas.jpg",
+    "description": "Hand-made Emblem on the cover of the BiTurbo V8 of the the Mercedes-Benz AMG GTC. True Craftsmanship! ",
+    "author": "Philip Blank",
+    "authorUrl": "https://unsplash.com/@philip_blank",
+    "photoUrl": "https://unsplash.com/photos/a-small-white-box-with-a-logo-MHCiM2bp-3w"
+  },
+  {
+    "file": "llaveros.jpg",
+    "description": "blue and silver key chain",
+    "author": "Lai Man Nung",
+    "authorUrl": "https://unsplash.com/@kirklai",
+    "photoUrl": "https://unsplash.com/photos/blue-and-silver-key-chain-c1_AmwFlEhs"
+  },
+  {
+    "file": "serigrafia.jpg",
+    "description": "a person working on a machine",
+    "author": "Anthony Roberts",
+    "authorUrl": "https://unsplash.com/@arcreates",
+    "photoUrl": "https://unsplash.com/photos/a-person-working-on-a-machine--OI61ziuAh0"
+  },
+  {
+    "file": "grabado.jpg",
+    "description": "A close up of a metal table with writing on it",
+    "author": "Ayanda Kunene",
+    "authorUrl": "https://unsplash.com/@abstract_ion",
+    "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-metal-table-with-writing-on-it-4CvXjk3WpsI"
+  },
+  {
+    "file": "destacado.jpg",
+    "description": "Academy Award on black background",
+    "author": "Mirko Fabian",
+    "authorUrl": "https://unsplash.com/@mirkofabian",
+    "photoUrl": "https://unsplash.com/photos/a-gold-and-silver-statue-S_oSMDZ5Kbg"
+  },
+  {
+    "file": "medallas.jpg",
+    "description": "a gold and silver trophy",
+    "author": "tommao wang",
+    "authorUrl": "https://unsplash.com/@tommaomaoer",
+    "photoUrl": "https://unsplash.com/photos/a-gold-and-silver-trophy-y7Hc1t3bH4Q"
+  }
+]
